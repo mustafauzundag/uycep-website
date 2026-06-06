@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+  <div class="quiz-box">
+
+    <h2>Atatürk hangi hastalıktan ölmüştür?</h2>
+
+   <button onclick="dogruCevap(this)"> 
+    A- Siroz
+   </button>
+   
+   <button onclick="yanlısCevap(this)"> 
+    B- Verem
+   </button>
+   
+    <button onclick="yanlısCevap(this)"> 
+    C- Kalp Krizi
+   </button>
+
+    <button onclick="yanlısCevap(this)"> 
+    D- Karaciğer Kanseri
+   </button>
+
+   <hr>
+
+   <h2>Atatürk ne zaman cumhurbaşkanı olmuştur?</h2>
+
+   <button onclick="yanlısCevap(this)"> 
+    A- 29 Ekim 1920
+   </button>
+   
+   <button onclick="yanlısCevap(this)"> 
+    B- 19 Mayıs 1920
+   </button>
+   
+    <button onclick="yanlısCevap(this)"> 
+    C- 19 Mayıs 1923
+   </button>
+
+    <button onclick="dogruCevap(this)"> 
+    D- 29 Ekim 1923
+   </button>
+
+    <hr>
+
+   <h2>Atatürk ne zaman, nerede evlendi?</h2>
+
+   <button onclick="dogruCevap(this)"> 
+    A- 29 Ocak 1923 , Beyaz köşk
+   </button>
+   
+   <button onclick="yanlısCevap(this)"> 
+    B- 14 Ocak 1923 , Atatürk Çiftliği
+   </button>
+   
+    <button onclick="yanlısCevap(this)"> 
+    C- 29 Ekim 1920 , Beyaz köşk
+   </button>
+
+    <button onclick="yanlısCevap(this)"> 
+    D- 14 Ocak 1920 , Atatürk Çiftliği
+   </button>
+
+     <hr>
+
+   <h2>Atatürk hangi bilimsel alanda kitap yazmıştır?</h2>
+
+   <button onclick="yanlısCevap(this)"> 
+    A- Fizik
+   </button>
+   
+   <button onclick="yanlısCevap(this)"> 
+    B- Tarih
+   </button>
+   
+    <button onclick="dogruCevap(this)"> 
+    C- Geometri
+   </button>
+
+    <button onclick="yanlısCevap(this)"> 
+    D- Felsefe
+   </button>
+
+   <hr>
+
+   <h2>Atatürk'e 'Kemal' adını kim vermiştir?</h2>
+
+   <button onclick="yanlısCevap(this )"> 
+    A- Ahmet Bey
+   </button>
+   
+   <button onclick="dogruCevap(this)"> 
+    B- Mustafa Bey
+   </button>
+   
+    <button onclick="yanlısCevap(this)"> 
+    C- Kemal Bey
+   </button>
+
+    <button onclick="yanlısCevap(this)"> 
+    D- Mehmet Bey
+   </button>
+
+   <hr>
+
+    <h2> Atatürk'ün hangi ülkede anıtı yoktur?</h2>
+
+   <button onclick="dogruCevap(this)"> 
+    A- Frankfurt,Almanya
+   </button>
+   
+   <button onclick="yanlısCevap(this)"> 
+    B- Bükreş,Romanya
+   </button>
+   
+    <button onclick="yanlısCevap(this)"> 
+    C- Canberra,Avustralya
+   </button>
+
+    <button onclick="yanlısCevap(this)"> 
+    D- Kuşimato,Japonya
+   </button>
+
+    <hr>
+
+   <h2> Matematik öğretmeni Yüzbaşı Mustafa Bey’in, öğrencisi Mustafa’nın başarılarından etkilenerek ona ''Kemal'' adını verdiği okulun adı nedir?</h2>
+
+   <button onclick="yanlısCevap(this)"> 
+    A- Şemsi Efendi İlkokulu
+   </button>
+   
+   <button onclick="dogruCevap(this)"> 
+    B- Selanik Askeri Rüştiyesi   
+   </button>
+   
+    <button onclick="yanlısCevap(this)"> 
+    C- İstanbul Harp Okulu
+   </button>
+
+    <button onclick="yanlısCevap(this)"> 
+    D- Manastır Askeri İdadisi
+   </button>
+
+   <hr>
+
+     <h2> Atatürk aşağıdakilerden hangisinin milli dans olmasını arzu ediyordu?</h2>
+
+   <button onclick="dogruCevap(this)"> 
+    A- Zeybek
+   </button>
+   
+   <button onclick="yanlısCevap(this)"> 
+    B- Çiftetelli  
+   </button>
+   
+    <button onclick="yanlısCevap(this)"> 
+    C- Yayla Yolları
+   </button>
+
+    <button onclick="yanlısCevap(this)"> 
+    D- Misket havası
+   </button>
+
+</div>
+
+<div class="score-box">
+   <p id="score">0</p>
+</div>
+
+<button onclick="sıfırla()">Sıfırla</button>
+
+<progress id="bar" value="0" max="8"></progress>
+
+<script src="index.js"></script>
+    
+</body>
+</html>
